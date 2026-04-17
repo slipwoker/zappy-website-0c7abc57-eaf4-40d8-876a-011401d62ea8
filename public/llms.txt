@@ -1,0 +1,79 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+חנות מוצרי ספורט מקוונת עם מגוון עצום של ציוד כושר לקבוצות ספורט ולספורטאים פרטיים. קנה בקלות, קבל במהירות, ותרגיש את ההבדל באימון הבא שלך!
+
+### ביצועים
+https://example.com/performance
+רוצה לשבור שיאים אישיים? בעמוד הביצועים של חנות מוצרי ספורט ProMove תמצא ציוד מתקדם שמתוכנן להוציא ממך את המיטב בכל אימון ותחרות.
+
+### אודות
+https://example.com/about
+ProMove נולדה מתוך אהבה אמיתית לספורט ולרצון לספק לכל ספורטאי בישראל גישה נוחה לציוד ספורט איכותי. היכנסו וגלו מי אנחנו ולמה אלפי לקוחות בוחרים בנו.
+
+### צור קשר
+https://example.com/contact
+יש לכם שאלה על ציוד כושר לקבוצות ספורט או צריכים עזרה בבחירת המוצר הנכון? צוות המומחים של ProMove כאן בשבילכם — צרו קשר עכשיו וקבלו מענה מהיר ומקצועי!
+
+### Products
+https://example.com/products
+המוצרים שלנו - ProMove
+
+### Cart
+https://example.com/cart
+עגלת הקניות שלך
+
+### Checkout
+https://example.com/checkout
+תשלום
+
+### Login
+https://example.com/login
+התחברות לקוחות
+
+### Account
+https://example.com/account
+החשבון שלי
+
+### Order Success
+https://example.com/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - ProMove
+
+### Category
+https://example.com/category/:slug
+מוצרים - ProMove
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
